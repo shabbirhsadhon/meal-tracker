@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-11-29T14:35:28.591Z",
+  "createdAt": "2026-11-29T16:14:47.424Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -823,6 +823,13 @@
           "amount": 276,
           "date": "2026-11-29",
           "buyer": "Shopno"
+        },
+        {
+          "id": "mx21i5cw7rw7",
+          "desc": "ফুলকপি, টমেটো, সিম, মরিচ, চাল, ডাল, ডিম",
+          "amount": 265,
+          "date": "2026-11-29",
+          "buyer": "Sadhon"
         }
       ],
       "adjustedUsers": {
