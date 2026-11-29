@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-11-29T16:15:11.799Z",
+  "createdAt": "2026-11-29T16:16:54.279Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -457,6 +457,13 @@
           "amount": 150,
           "date": "2026-11-29",
           "note": ""
+        },
+        {
+          "id": "mx21kv8ospfx",
+          "user": "Sadhon",
+          "amount": 25,
+          "date": "2026-11-29",
+          "note": "এডজাস্ট করার জন্য অ্যাড"
         }
       ],
       "expenditures": [
