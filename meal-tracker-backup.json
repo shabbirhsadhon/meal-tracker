@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-02T11:58:29.875Z",
+  "createdAt": "2026-12-02T11:58:47.280Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2320,7 +2320,15 @@
           "isAdjustment": true
         }
       ],
-      "expenditures": [],
+      "expenditures": [
+        {
+          "id": "mx62ohea3stt",
+          "desc": "বাজার",
+          "amount": 760,
+          "date": "2026-12-02",
+          "buyer": "Ovi"
+        }
+      ],
       "adjustedUsers": {
         "Shopno": true,
         "Ovi": true
