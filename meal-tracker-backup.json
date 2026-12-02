@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-02T11:58:19.365Z",
+  "createdAt": "2026-12-02T11:58:22.973Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2310,11 +2310,20 @@
           "date": "2026-12-02",
           "note": "জমা ৳500.00 + গত মাস পাবে ৳2.19 = নেট ৳502.19 (নভে 2026)",
           "isAdjustment": true
+        },
+        {
+          "id": "mx62nyn24nrz",
+          "user": "Ovi",
+          "amount": 608.4,
+          "date": "2026-12-02",
+          "note": "জমা ৳500.00 + গত মাস পাবে ৳108.40 = নেট ৳608.40 (নভে 2026)",
+          "isAdjustment": true
         }
       ],
       "expenditures": [],
       "adjustedUsers": {
-        "Shopno": true
+        "Shopno": true,
+        "Ovi": true
       },
       "finalCash": null,
       "finMode": null
