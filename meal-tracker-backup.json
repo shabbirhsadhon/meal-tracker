@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-05T15:47:24.425Z",
+  "createdAt": "2026-12-05T15:48:46.868Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2399,6 +2399,14 @@
           "amount": 150,
           "date": "2026-12-05",
           "note": ""
+        },
+        {
+          "id": "mxal7t85bw6w",
+          "user": "Nahian",
+          "amount": 11.99,
+          "date": "2026-12-05",
+          "note": "জমা ৳0.00 + গত মাস পাবে ৳11.99 = নেট ৳11.99 (নভে 2026)",
+          "isAdjustment": true
         }
       ],
       "expenditures": [
@@ -2457,7 +2465,8 @@
         "Ovi": true,
         "Sadhon": true,
         "Alamin": true,
-        "Shahria": true
+        "Shahria": true,
+        "Nahian": true
       },
       "finalCash": null,
       "finMode": null
