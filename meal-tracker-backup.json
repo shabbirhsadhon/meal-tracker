@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-06T15:52:25.224Z",
+  "createdAt": "2026-12-06T15:53:11.643Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2511,6 +2511,13 @@
           "amount": 50,
           "date": "2026-12-06",
           "buyer": "Sadhon"
+        },
+        {
+          "id": "mxc0tc71jwwb",
+          "desc": "Hidden Bazar Adjustment",
+          "amount": 180,
+          "date": "2026-12-06",
+          "buyer": ""
         }
       ],
       "adjustedUsers": {
