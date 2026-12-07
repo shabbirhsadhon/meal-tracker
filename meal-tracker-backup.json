@@ -2555,6 +2555,45 @@
     },
     "mt3_tg_messages": [
       {
+        "id": "9uulovbo",
+        "text": "🌙 <b>দৈনিক সারসংক্ষেপ — 7 ডিসেম্বর 2026 (সোম)</b>\n<blockquote>🍽 <b>গতকালের মিল</b> (মোট: 5)\n  👤 Shahria: 1\n  👤 Alamin: 1\n  👤 Shopno: 1\n  👤 Ovi: 1\n  👤 Mujahid: 1</blockquote>\n<blockquote>💰 <b>গতকালের ডিপোজিট</b>\n  💰 Alamin: ৳200.00</blockquote>\n<blockquote>🛒 <b>গতকালের খরচ</b>\n  🛒 Bazar: ৳600.00</blockquote>\n<blockquote>📊 <b>ডিসেম্বর মাসের সার্বিক অবস্থা:</b>\nমিল ব্যালেন্স: ৳2505.00\nমোট খরচ: ৳3595.00\nমোট ডিপোজিট: ৳6100.00\nমোট মিল: 61.5\nমিল রেট: ৳58.46</blockquote>\n<blockquote>⚖️ <b>দেনা পাওনা:</b>\n✅ Sadhon: ৳590.28 পাবে\n❌ Nahian: ৳426.42 দিতে হবে\n✅ Shahria: ৳1110.69 পাবে\n❌ Alamin: ৳500.35 দিতে হবে\n✅ Shopno: ৳1067.64 পাবে\n✅ Ovi: ৳1023.85 পাবে\n❌ Mujahid: ৳360.68 দিতে হবে</blockquote>",
+        "sentAt": "2026-12-08T00:01:33.275303+06:00",
+        "msgIds": [
+          {
+            "chatId": "6667029843",
+            "msgId": 5125
+          },
+          {
+            "chatId": "6501020062",
+            "msgId": 5126
+          },
+          {
+            "chatId": "5567617813",
+            "msgId": 5127
+          },
+          {
+            "chatId": "7863401687",
+            "msgId": 5128
+          },
+          {
+            "chatId": "6029143590",
+            "msgId": 5129
+          },
+          {
+            "chatId": "8594778816",
+            "msgId": 5130
+          },
+          {
+            "chatId": "8815336624",
+            "msgId": 5131
+          },
+          {
+            "chatId": "7845211938",
+            "msgId": 5132
+          }
+        ]
+      },
+      {
         "id": "mxdjkc2mjn7b",
         "text": "📝 <b>মিলট্র্যাকার আপডেট</b> — ডিসেম্বর 2026\n<blockquote>🛒 নতুন খরচ: Bazar — ৳600.00 (Mujahid)</blockquote>\n<blockquote>📊 <b>চলতি অবস্থা:</b>\nমিল ব্যালেন্স: ৳2505.00\nমোট খরচ: ৳3595.00\nমোট ডিপোজিট: ৳6100.00\nমোট মিল: 61.5\nমিল রেট: ৳58.46</blockquote>",
         "sentAt": "2026-12-07T17:25:48.958Z",
