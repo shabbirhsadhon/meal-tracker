@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-08T16:00:50.521Z",
+  "createdAt": "2026-12-08T16:00:54.797Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2458,6 +2458,13 @@
           "id": "mxev2fell3de",
           "user": "Nahian",
           "amount": 1000,
+          "date": "2026-12-08",
+          "note": ""
+        },
+        {
+          "id": "mxevyywew791",
+          "user": "Mujahid",
+          "amount": 60,
           "date": "2026-12-08",
           "note": ""
         }
