@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-09T08:23:48.779Z",
+  "createdAt": "2026-12-09T08:24:26.163Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2569,6 +2569,13 @@
           "amount": 60,
           "date": "2026-12-08",
           "buyer": "Mujahid"
+        },
+        {
+          "id": "mxfv3sd14fnx",
+          "desc": "মুরগি, সবজি, তেল",
+          "amount": 565,
+          "date": "2026-12-09",
+          "buyer": "Ovi"
         }
       ],
       "adjustedUsers": {
