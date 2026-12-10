@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-10T19:26:07.217Z",
+  "createdAt": "2026-12-10T19:26:14.672Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2620,6 +2620,45 @@
       "finMode": null
     },
     "mt3_tg_messages": [
+      {
+        "id": "mxhy6qb69bt3",
+        "text": "📝 <b>মিলট্র্যাকার আপডেট</b> — ডিসেম্বর 2026\n<blockquote>🍽 মিল পরিবর্তন: 10 তারিখ Ovi: মিল 1.5→0.5 (মোট: 0.5)</blockquote>\n<blockquote>📊 <b>চলতি অবস্থা:</b>\nমিল ব্যালেন্স: ৳3850.00\nমোট খরচ: ৳4310.00\nমোট ডিপোজিট: ৳8160.00\nমোট মিল: 89\nমিল রেট: ৳48.43</blockquote>",
+        "sentAt": "2026-12-10T19:26:13.170Z",
+        "msgIds": [
+          {
+            "chatId": "6667029843",
+            "msgId": 5229
+          },
+          {
+            "chatId": "5567617813",
+            "msgId": 5230
+          },
+          {
+            "chatId": "7863401687",
+            "msgId": 5231
+          },
+          {
+            "chatId": "6029143590",
+            "msgId": 5232
+          },
+          {
+            "chatId": "6501020062",
+            "msgId": 5233
+          },
+          {
+            "chatId": "8815336624",
+            "msgId": 5234
+          },
+          {
+            "chatId": "8594778816",
+            "msgId": 5235
+          },
+          {
+            "chatId": "7845211938",
+            "msgId": 5236
+          }
+        ]
+      },
       {
         "id": "adg2ikt9",
         "text": "🌙 <b>দৈনিক সারসংক্ষেপ — 10 ডিসেম্বর 2026 (বৃহ)</b>\n<blockquote>🍽 <b>গতকালের মিল</b> (মোট: 10.5)\n  👤 Sadhon: 1\n  👤 Shahria: 2\n  👤 Alamin: 2\n  👤 Shopno: 2\n  👤 Ovi: 1.5\n  👤 Mujahid: 2</blockquote>\n<blockquote>💰 <b>গতকালের ডিপোজিট</b>\n  কোনো ডিপোজিট নেই</blockquote>\n<blockquote>🛒 <b>গতকালের খরচ</b>\n  কোনো খরচ নেই</blockquote>\n<blockquote>📊 <b>ডিসেম্বর মাসের সার্বিক অবস্থা:</b>\nমিল ব্যালেন্স: ৳3850.00\nমোট খরচ: ৳4310.00\nমোট ডিপোজিট: ৳8160.00\nমোট মিল: 90\nমিল রেট: ৳47.89</blockquote>\n<blockquote>⚖️ <b>দেনা পাওনা:</b>\n✅ Sadhon: ৳536.77 পাবে\n✅ Nahian: ৳652.82 পাবে\n✅ Shahria: ৳971.63 পাবে\n✅ Alamin: ৳371.15 পাবে\n✅ Shopno: ৳885.97 পাবে\n✅ Ovi: ৳866.12 পাবে\n❌ Mujahid: ৳434.46 দিতে হবে</blockquote>",
