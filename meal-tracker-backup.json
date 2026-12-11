@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-11T09:55:52.835Z",
+  "createdAt": "2026-12-11T09:56:10.590Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -1433,6 +1433,13 @@
           "amount": 90,
           "date": "2026-12-09",
           "buyer": "Sadhon"
+        },
+        {
+          "id": "mxit9gxs5jub",
+          "desc": "bazar",
+          "amount": 500,
+          "date": "2026-12-11",
+          "buyer": "Alamin"
         }
       ],
       "adjustedUsers": {
