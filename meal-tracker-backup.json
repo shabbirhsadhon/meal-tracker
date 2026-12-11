@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-10T19:26:14.672Z",
+  "createdAt": "2026-12-11T07:33:38.455Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -12,6 +12,257 @@
     "Mujahid"
   ],
   "months": {
+    "mt3_2026_4": {
+      "users": [
+        "Sadhon",
+        "Nahian",
+        "Shahria",
+        "Alamin",
+        "Shourov"
+      ],
+      "meals": {
+        "3": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 1,
+          "Alamin": 2
+        },
+        "4": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 1,
+          "Alamin": 1
+        },
+        "5": {
+          "Sadhon": 1,
+          "Nahian": 1,
+          "Alamin": 1
+        },
+        "6": {
+          "Sadhon": 1,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2
+        },
+        "7": {
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "8": {
+          "Nahian": 1,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "9": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "10": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "11": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 1
+        },
+        "12": {
+          "Sadhon": 1,
+          "Nahian": 1,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "13": {
+          "Sadhon": 1,
+          "Nahian": 1.5,
+          "Shahria": 1.5,
+          "Alamin": 1.5,
+          "Shourov": 1.5
+        },
+        "14": {
+          "Sadhon": 2,
+          "Nahian": 1,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "15": {
+          "Sadhon": 1.5,
+          "Shahria": 1.5,
+          "Alamin": 1.5,
+          "Shourov": 2
+        },
+        "16": {
+          "Sadhon": 1,
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shourov": 1
+        },
+        "17": {
+          "Sadhon": 2,
+          "Shahria": 1,
+          "Alamin": 2,
+          "Shourov": 1
+        },
+        "18": {
+          "Sadhon": 2,
+          "Shahria": 1,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "19": {
+          "Sadhon": 2,
+          "Shahria": 1,
+          "Alamin": 2,
+          "Shourov": 2
+        },
+        "20": {
+          "Sadhon": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shourov": 2
+        }
+      },
+      "guests": {
+        "14": {
+          "Sadhon": 0,
+          "Nahian": 0,
+          "Shahria": 1,
+          "Alamin": 0,
+          "Shourov": 0
+        }
+      },
+      "deposits": [
+        {
+          "id": "mpcno2rqd1rn",
+          "user": "Sadhon",
+          "amount": 940,
+          "date": "2026-05-10",
+          "note": ""
+        },
+        {
+          "id": "mpcnokefk4ek",
+          "user": "Nahian",
+          "amount": 1250,
+          "date": "2026-05-10",
+          "note": ""
+        },
+        {
+          "id": "mpcnor1p9vnv",
+          "user": "Shahria",
+          "amount": 908,
+          "date": "2026-05-10",
+          "note": ""
+        },
+        {
+          "id": "mpcnozfkb7m9",
+          "user": "Alamin",
+          "amount": 700,
+          "date": "2026-05-10",
+          "note": ""
+        },
+        {
+          "id": "mpcnp67jqs1n",
+          "user": "Shourov",
+          "amount": 691,
+          "date": "2026-05-10",
+          "note": ""
+        },
+        {
+          "id": "mpdrey8tgr39",
+          "user": "Sadhon",
+          "amount": 100,
+          "date": "2026-05-20",
+          "note": ""
+        },
+        {
+          "id": "mpdxeolei0nx",
+          "user": "Shourov",
+          "amount": 300,
+          "date": "2026-05-20",
+          "note": ""
+        }
+      ],
+      "expenditures": [
+        {
+          "id": "mpcnq1ar53n5",
+          "desc": "Heavy Bazar",
+          "amount": 4700,
+          "date": "2026-05-10",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "mpcnqjqzm2dl",
+          "desc": "Bajar",
+          "amount": 125,
+          "date": "2026-05-17",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mpcnr4zc2j94",
+          "desc": "পটল",
+          "amount": 40,
+          "date": "2026-05-18",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "mpcnrhexw51a",
+          "desc": "বাজার",
+          "amount": 20,
+          "date": "2026-05-18",
+          "buyer": ""
+        },
+        {
+          "id": "mpcnrydpjist",
+          "desc": "বাজার",
+          "amount": 120,
+          "date": "2026-05-19",
+          "buyer": "Shahria"
+        },
+        {
+          "id": "mpcpj7i724bq",
+          "desc": "কচুর ছড়া",
+          "amount": 60,
+          "date": "2026-05-19",
+          "buyer": "Shahria"
+        },
+        {
+          "id": "mpdioycrjsj1",
+          "desc": "ডিম",
+          "amount": 50,
+          "date": "2026-05-20",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mpdxu7y4841n",
+          "desc": "মাছ,বেগুন",
+          "amount": 185,
+          "date": "2026-05-20",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "mpf1hdh1v51k",
+          "desc": "পুঁইশাক",
+          "amount": 40,
+          "date": "2026-05-21",
+          "buyer": "Sadhon"
+        }
+      ],
+      "adjustedUsers": {},
+      "finalCash": 220
+    },
     "mt3_2026_10": {
       "users": [
         "Sadhon",
@@ -867,6 +1118,335 @@
       "finalCash": null,
       "finMode": null
     },
+    "mt3_2026_11": {
+      "users": [
+        "Sadhon",
+        "Nahian",
+        "Shahria",
+        "Alamin",
+        "Shopno",
+        "Ovi",
+        "Mujahid"
+      ],
+      "meals": {
+        "2": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "3": {
+          "Sadhon": 1,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 1,
+          "Mujahid": 2
+        },
+        "4": {
+          "Nahian": 2,
+          "Shahria": 1,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 1.5,
+          "Mujahid": 1
+        },
+        "5": {
+          "Sadhon": 1,
+          "Nahian": 1.5,
+          "Shahria": 1.5,
+          "Alamin": 1.5,
+          "Shopno": 1,
+          "Ovi": 1.5,
+          "Mujahid": 2
+        },
+        "6": {
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "7": {
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shopno": 1,
+          "Ovi": 1,
+          "Mujahid": 1
+        },
+        "8": {
+          "Sadhon": 1,
+          "Nahian": 0,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 1
+        },
+        "9": {
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "10": {
+          "Sadhon": 1,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 0.5,
+          "Mujahid": 2
+        }
+      },
+      "guests": {
+        "6": {
+          "Sadhon": 0,
+          "Nahian": 0,
+          "Shahria": 0,
+          "Alamin": 0,
+          "Shopno": 0,
+          "Ovi": 1,
+          "Mujahid": 0
+        }
+      },
+      "deposits": [
+        {
+          "id": "mx62nqejwynn",
+          "user": "Shopno",
+          "amount": 502.19,
+          "date": "2026-12-02",
+          "note": "জমা ৳500.00 + গত মাস পাবে ৳2.19 = নেট ৳502.19 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mx62nyn24nrz",
+          "user": "Ovi",
+          "amount": 608.4,
+          "date": "2026-12-02",
+          "note": "জমা ৳500.00 + গত মাস পাবে ৳108.40 = নেট ৳608.40 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mx7boeqc14pb",
+          "user": "Sadhon",
+          "amount": 824.1,
+          "date": "2026-12-03",
+          "note": "জমা ৳500.00 + গত মাস পাবে ৳324.10 = নেট ৳824.10 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mx7ii4dx5rh7",
+          "user": "Shopno",
+          "amount": 1000,
+          "date": "2026-12-03",
+          "note": ""
+        },
+        {
+          "id": "mx7iifwf1gsh",
+          "user": "Ovi",
+          "amount": 1000,
+          "date": "2026-12-03",
+          "note": ""
+        },
+        {
+          "id": "mx8qebv2b1aw",
+          "user": "Alamin",
+          "amount": -86.57,
+          "date": "2026-12-04",
+          "note": "জমা ৳250.00 - গত মাস দিতে হবে ৳336.57 = নেট ৳-86.57 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mxaea2u6w7gj",
+          "user": "Shahria",
+          "amount": 1666.02,
+          "date": "2026-12-05",
+          "note": "জমা ৳1500.00 + গত মাস পাবে ৳166.02 = নেট ৳1666.02 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mxal5vywjuuk",
+          "user": "Shopno",
+          "amount": 150,
+          "date": "2026-12-05",
+          "note": ""
+        },
+        {
+          "id": "mxal7t85bw6w",
+          "user": "Nahian",
+          "amount": 11.99,
+          "date": "2026-12-05",
+          "note": "জমা ৳0.00 + গত মাস পাবে ৳11.99 = নেট ৳11.99 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mxbx7p02auj4",
+          "user": "Mujahid",
+          "amount": -276.13,
+          "date": "2026-12-06",
+          "note": "জমা ৳0.00 - গত মাস দিতে হবে ৳276.13 = নেট ৳-276.13 (নভে 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mxc0krm0sdp1",
+          "user": "Mujahid",
+          "amount": 500,
+          "date": "2026-12-06",
+          "note": ""
+        },
+        {
+          "id": "mxdflin45qc0",
+          "user": "Alamin",
+          "amount": 200,
+          "date": "2026-12-07",
+          "note": ""
+        },
+        {
+          "id": "mxev2fell3de",
+          "user": "Nahian",
+          "amount": 1000,
+          "date": "2026-12-08",
+          "note": ""
+        },
+        {
+          "id": "mxevyywew791",
+          "user": "Mujahid",
+          "amount": 60,
+          "date": "2026-12-08",
+          "note": ""
+        },
+        {
+          "id": "mxgau0u2mkxi",
+          "user": "Alamin",
+          "amount": 1000,
+          "date": "2026-12-09",
+          "note": ""
+        }
+      ],
+      "expenditures": [
+        {
+          "id": "mx62ohea3stt",
+          "desc": "বাজার",
+          "amount": 760,
+          "date": "2026-12-02",
+          "buyer": "Ovi"
+        },
+        {
+          "id": "mx6es2ow4sj3",
+          "desc": "Bazar",
+          "amount": 240,
+          "date": "2026-12-02",
+          "buyer": "Shahria"
+        },
+        {
+          "id": "mx7mtt6w83r5",
+          "desc": "Bazar",
+          "amount": 140,
+          "date": "2026-12-03",
+          "buyer": "Nahian"
+        },
+        {
+          "id": "mx8dctjqu1ne",
+          "desc": "বাজার",
+          "amount": 450,
+          "date": "2026-12-04",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mx8qe2c2gnvi",
+          "desc": "বাজার",
+          "amount": 430,
+          "date": "2026-12-04",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mx9tjug83he5",
+          "desc": "বাজার",
+          "amount": 110,
+          "date": "2026-12-05",
+          "buyer": "Nahian"
+        },
+        {
+          "id": "mxakcr7uofhx",
+          "desc": "বাজার",
+          "amount": 180,
+          "date": "2026-12-05",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "mxasn2xe2e7r",
+          "desc": "মুরগি",
+          "amount": 260,
+          "date": "2026-12-06",
+          "buyer": "Shopno"
+        },
+        {
+          "id": "mxb8e19jejci",
+          "desc": "চাল",
+          "amount": 195,
+          "date": "2026-12-06",
+          "buyer": "Ovi"
+        },
+        {
+          "id": "mxbsf8guo50r",
+          "desc": "বেগুন",
+          "amount": 50,
+          "date": "2026-12-06",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "mxc0tc71jwwb",
+          "desc": "Hidden Bazar Adjustment",
+          "amount": 180,
+          "date": "2026-12-06",
+          "buyer": ""
+        },
+        {
+          "id": "mxdjk6xh4hjr",
+          "desc": "Bazar",
+          "amount": 600,
+          "date": "2026-12-07",
+          "buyer": "Mujahid"
+        },
+        {
+          "id": "mxevyprpa3tq",
+          "desc": "পিঁয়াজ",
+          "amount": 60,
+          "date": "2026-12-08",
+          "buyer": "Mujahid"
+        },
+        {
+          "id": "mxfv3sd14fnx",
+          "desc": "মুরগি, সবজি, তেল",
+          "amount": 565,
+          "date": "2026-12-09",
+          "buyer": "Ovi"
+        },
+        {
+          "id": "mxg9qfnbj5n2",
+          "desc": "ডিম",
+          "amount": 90,
+          "date": "2026-12-09",
+          "buyer": "Sadhon"
+        }
+      ],
+      "adjustedUsers": {
+        "Shopno": true,
+        "Ovi": true,
+        "Sadhon": true,
+        "Alamin": true,
+        "Shahria": true,
+        "Nahian": true,
+        "Mujahid": true
+      },
+      "finalCash": null,
+      "finMode": null
+    },
     "mt3_tg_settings": {
       "token": "",
       "enabled": true,
@@ -1615,1010 +2195,6 @@
       "finMode": "mismatch",
       "finalMode": "mismatch"
     },
-    "mt3_tg_subscribers": [
-      "6667029843",
-      "6501020062",
-      "5567617813",
-      "7863401687",
-      "6029143590",
-      "8594778816",
-      "8815336624",
-      "7845211938"
-    ],
-    "mt3_2026_9": {
-      "users": [
-        "Sadhon",
-        "Nahian",
-        "Shahria",
-        "Alamin",
-        "Shopno",
-        "Ovi",
-        "Mujahid"
-      ],
-      "meals": {
-        "1": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "2": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "3": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 1
-        },
-        "4": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "5": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "6": {
-          "Sadhon": 1,
-          "Nahian": 1,
-          "Shahria": 1,
-          "Alamin": 1,
-          "Shopno": 1,
-          "Ovi": 1,
-          "Mujahid": 1
-        },
-        "7": {
-          "Sadhon": 1,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 1,
-          "Ovi": 1,
-          "Mujahid": 1
-        },
-        "8": {
-          "Sadhon": 2,
-          "Nahian": 0,
-          "Shahria": 1,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "9": {
-          "Sadhon": 1,
-          "Nahian": 0,
-          "Shahria": 1,
-          "Alamin": 1,
-          "Shopno": 1,
-          "Ovi": 1,
-          "Mujahid": 1
-        },
-        "10": {
-          "Sadhon": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "11": {
-          "Sadhon": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "12": {
-          "Sadhon": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 1
-        },
-        "13": {
-          "Sadhon": 1,
-          "Shahria": 1,
-          "Alamin": 1,
-          "Shopno": 1,
-          "Ovi": 1,
-          "Mujahid": 1
-        },
-        "14": {
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "15": {
-          "Alamin": 1,
-          "Shopno": 1,
-          "Ovi": 0,
-          "Mujahid": 1
-        },
-        "28": {
-          "Shahria": 0.5,
-          "Alamin": 0.5,
-          "Shopno": 0.5,
-          "Ovi": 0.5,
-          "Mujahid": 0.5
-        },
-        "29": {
-          "Shahria": 1.5,
-          "Alamin": 1,
-          "Shopno": 0.5,
-          "Ovi": 0.5,
-          "Mujahid": 1.5
-        },
-        "30": {
-          "Shahria": 0,
-          "Alamin": 0,
-          "Shopno": 0,
-          "Ovi": 0,
-          "Mujahid": 0
-        }
-      },
-      "guests": {},
-      "deposits": [
-        {
-          "id": "mupeo77mteh3",
-          "user": "Nahian",
-          "amount": 38.91,
-          "date": "2026-10-01",
-          "note": "জমা ৳100.00 - গত মাস দিতে হবে ৳61.09 = নেট ৳38.91 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "muptpv4s1lr3",
-          "user": "Alamin",
-          "amount": -23.210000000000008,
-          "date": "2026-10-01",
-          "note": "জমা ৳150.00 - গত মাস দিতে হবে ৳173.21 = নেট ৳-23.21 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "muqk6fg9ae0g",
-          "user": "Alamin",
-          "amount": 150,
-          "date": "2026-10-02",
-          "note": ""
-        },
-        {
-          "id": "muqk7sghe58h",
-          "user": "Shopno",
-          "amount": 868.35,
-          "date": "2026-10-02",
-          "note": "জমা ৳1000.00 - গত মাস দিতে হবে ৳131.65 = নেট ৳868.35 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "muqk80fc0y65",
-          "user": "Ovi",
-          "amount": 1003.62,
-          "date": "2026-10-02",
-          "note": "জমা ৳1000.00 + গত মাস পাবে ৳3.62 = নেট ৳1003.62 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "muscklzjaw3u",
-          "user": "Shahria",
-          "amount": 1275.69,
-          "date": "2026-10-03",
-          "note": "জমা ৳1100.00 + গত মাস পাবে ৳175.69 = নেট ৳1275.69 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "muscln556406",
-          "user": "Shahria",
-          "amount": 300,
-          "date": "2026-10-03",
-          "note": ""
-        },
-        {
-          "id": "mutmzf928c0f",
-          "user": "Shopno",
-          "amount": 250,
-          "date": "2026-10-04",
-          "note": ""
-        },
-        {
-          "id": "muy42p28fedq",
-          "user": "Sadhon",
-          "amount": 1236.05,
-          "date": "2026-10-07",
-          "note": "জমা ৳1000.00 + গত মাস পাবে ৳236.05 = নেট ৳1236.05 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "muzmah8tkqzf",
-          "user": "Alamin",
-          "amount": 500,
-          "date": "2026-10-08",
-          "note": ""
-        },
-        {
-          "id": "mv51qi83b1os",
-          "user": "Mujahid",
-          "amount": 660.59,
-          "date": "2026-10-12",
-          "note": "জমা ৳700.00 - গত মাস দিতে হবে ৳39.41 = নেট ৳660.59 (সেপ্টেম্বর 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mvtabsv44rep",
-          "user": "Alamin",
-          "amount": 350,
-          "date": "2026-10-29",
-          "note": ""
-        }
-      ],
-      "expenditures": [
-        {
-          "id": "muptpc4xm1sh",
-          "desc": "বাজার",
-          "amount": 150,
-          "date": "2026-10-01",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "muqk6wmex91d",
-          "desc": "বাজার",
-          "amount": 140,
-          "date": "2026-10-02",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "muquhuyqlf3k",
-          "desc": "মুরগি, মশলা",
-          "amount": 380,
-          "date": "2026-10-02",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mur2fvihiyyw",
-          "desc": "Mach",
-          "amount": 200,
-          "date": "2026-10-02",
-          "buyer": "Nahian"
-        },
-        {
-          "id": "muskfxkxqkuu",
-          "desc": "Bazar",
-          "amount": 935,
-          "date": "2026-10-03",
-          "buyer": "Shopno"
-        },
-        {
-          "id": "mutmam8pnnh9",
-          "desc": "করলা, ডিম",
-          "amount": 155,
-          "date": "2026-10-04",
-          "buyer": "Shopno"
-        },
-        {
-          "id": "mutr77ahshux",
-          "desc": "bazar",
-          "amount": 50,
-          "date": "2026-10-04",
-          "buyer": "Ovi"
-        },
-        {
-          "id": "mutx3kmu1dvh",
-          "desc": "মাছ, বেগুন, পিয়াজ, পলিথিন",
-          "amount": 500,
-          "date": "2026-10-04",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "muv2rpuxemq9",
-          "desc": "বাজার",
-          "amount": 40,
-          "date": "2026-10-05",
-          "buyer": "Nahian"
-        },
-        {
-          "id": "muwl6wniaf26",
-          "desc": "বাজার",
-          "amount": 334,
-          "date": "2026-10-06",
-          "buyer": "Ovi"
-        },
-        {
-          "id": "muxma91227ez",
-          "desc": "পুঁইশাক",
-          "amount": 80,
-          "date": "2026-10-07",
-          "buyer": "Shopno"
-        },
-        {
-          "id": "muyerr70ago0",
-          "desc": "bazar",
-          "amount": 260,
-          "date": "2026-10-07",
-          "buyer": "Shahria"
-        },
-        {
-          "id": "muzf4asnbg2q",
-          "desc": "বাজার",
-          "amount": 600,
-          "date": "2026-10-08",
-          "buyer": "Shahria"
-        },
-        {
-          "id": "muzod8rkr1sf",
-          "desc": "বাজার",
-          "amount": 445,
-          "date": "2026-10-08",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mv0xf0n3opt8",
-          "desc": "bazar",
-          "amount": 60,
-          "date": "2026-10-09",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mv2hfn62uoz4",
-          "desc": "মুরগি",
-          "amount": 300,
-          "date": "2026-10-10",
-          "buyer": "Shopno"
-        },
-        {
-          "id": "mv3v6c6djt3n",
-          "desc": "বাজার",
-          "amount": 500,
-          "date": "2026-10-11",
-          "buyer": "Shopno"
-        },
-        {
-          "id": "mv52i2utmp5y",
-          "desc": "বাজার",
-          "amount": 300,
-          "date": "2026-10-12",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "mv70havune4h",
-          "desc": "বাজার",
-          "amount": 290,
-          "date": "2026-10-14",
-          "buyer": ""
-        },
-        {
-          "id": "mvtcfuh40ve8",
-          "desc": "bazar",
-          "amount": 370,
-          "date": "2026-10-29",
-          "buyer": "Shahria"
-        },
-        {
-          "id": "mvtv0kc1sy5r",
-          "desc": "bazar",
-          "amount": 30,
-          "date": "2026-10-29",
-          "buyer": "Shahria"
-        }
-      ],
-      "adjustedUsers": {
-        "Nahian": true,
-        "Alamin": true,
-        "Shopno": true,
-        "Ovi": true,
-        "Shahria": true,
-        "Sadhon": true,
-        "Mujahid": true
-      },
-      "finalCash": 80,
-      "finMode": "mismatch",
-      "finalMode": "mismatch"
-    },
-    "mt3_2026_4": {
-      "users": [
-        "Sadhon",
-        "Nahian",
-        "Shahria",
-        "Alamin",
-        "Shourov"
-      ],
-      "meals": {
-        "3": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 1,
-          "Alamin": 2
-        },
-        "4": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 1,
-          "Alamin": 1
-        },
-        "5": {
-          "Sadhon": 1,
-          "Nahian": 1,
-          "Alamin": 1
-        },
-        "6": {
-          "Sadhon": 1,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2
-        },
-        "7": {
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "8": {
-          "Nahian": 1,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "9": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "10": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "11": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 1
-        },
-        "12": {
-          "Sadhon": 1,
-          "Nahian": 1,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "13": {
-          "Sadhon": 1,
-          "Nahian": 1.5,
-          "Shahria": 1.5,
-          "Alamin": 1.5,
-          "Shourov": 1.5
-        },
-        "14": {
-          "Sadhon": 2,
-          "Nahian": 1,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "15": {
-          "Sadhon": 1.5,
-          "Shahria": 1.5,
-          "Alamin": 1.5,
-          "Shourov": 2
-        },
-        "16": {
-          "Sadhon": 1,
-          "Shahria": 1,
-          "Alamin": 1,
-          "Shourov": 1
-        },
-        "17": {
-          "Sadhon": 2,
-          "Shahria": 1,
-          "Alamin": 2,
-          "Shourov": 1
-        },
-        "18": {
-          "Sadhon": 2,
-          "Shahria": 1,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "19": {
-          "Sadhon": 2,
-          "Shahria": 1,
-          "Alamin": 2,
-          "Shourov": 2
-        },
-        "20": {
-          "Sadhon": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shourov": 2
-        }
-      },
-      "guests": {
-        "14": {
-          "Sadhon": 0,
-          "Nahian": 0,
-          "Shahria": 1,
-          "Alamin": 0,
-          "Shourov": 0
-        }
-      },
-      "deposits": [
-        {
-          "id": "mpcno2rqd1rn",
-          "user": "Sadhon",
-          "amount": 940,
-          "date": "2026-05-10",
-          "note": ""
-        },
-        {
-          "id": "mpcnokefk4ek",
-          "user": "Nahian",
-          "amount": 1250,
-          "date": "2026-05-10",
-          "note": ""
-        },
-        {
-          "id": "mpcnor1p9vnv",
-          "user": "Shahria",
-          "amount": 908,
-          "date": "2026-05-10",
-          "note": ""
-        },
-        {
-          "id": "mpcnozfkb7m9",
-          "user": "Alamin",
-          "amount": 700,
-          "date": "2026-05-10",
-          "note": ""
-        },
-        {
-          "id": "mpcnp67jqs1n",
-          "user": "Shourov",
-          "amount": 691,
-          "date": "2026-05-10",
-          "note": ""
-        },
-        {
-          "id": "mpdrey8tgr39",
-          "user": "Sadhon",
-          "amount": 100,
-          "date": "2026-05-20",
-          "note": ""
-        },
-        {
-          "id": "mpdxeolei0nx",
-          "user": "Shourov",
-          "amount": 300,
-          "date": "2026-05-20",
-          "note": ""
-        }
-      ],
-      "expenditures": [
-        {
-          "id": "mpcnq1ar53n5",
-          "desc": "Heavy Bazar",
-          "amount": 4700,
-          "date": "2026-05-10",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "mpcnqjqzm2dl",
-          "desc": "Bajar",
-          "amount": 125,
-          "date": "2026-05-17",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mpcnr4zc2j94",
-          "desc": "পটল",
-          "amount": 40,
-          "date": "2026-05-18",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "mpcnrhexw51a",
-          "desc": "বাজার",
-          "amount": 20,
-          "date": "2026-05-18",
-          "buyer": ""
-        },
-        {
-          "id": "mpcnrydpjist",
-          "desc": "বাজার",
-          "amount": 120,
-          "date": "2026-05-19",
-          "buyer": "Shahria"
-        },
-        {
-          "id": "mpcpj7i724bq",
-          "desc": "কচুর ছড়া",
-          "amount": 60,
-          "date": "2026-05-19",
-          "buyer": "Shahria"
-        },
-        {
-          "id": "mpdioycrjsj1",
-          "desc": "ডিম",
-          "amount": 50,
-          "date": "2026-05-20",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mpdxu7y4841n",
-          "desc": "মাছ,বেগুন",
-          "amount": 185,
-          "date": "2026-05-20",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "mpf1hdh1v51k",
-          "desc": "পুঁইশাক",
-          "amount": 40,
-          "date": "2026-05-21",
-          "buyer": "Sadhon"
-        }
-      ],
-      "adjustedUsers": {},
-      "finalCash": 220
-    },
-    "mt3_2026_11": {
-      "users": [
-        "Sadhon",
-        "Nahian",
-        "Shahria",
-        "Alamin",
-        "Shopno",
-        "Ovi",
-        "Mujahid"
-      ],
-      "meals": {
-        "2": {
-          "Sadhon": 2,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "3": {
-          "Sadhon": 1,
-          "Nahian": 2,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 1,
-          "Mujahid": 2
-        },
-        "4": {
-          "Nahian": 2,
-          "Shahria": 1,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 1.5,
-          "Mujahid": 1
-        },
-        "5": {
-          "Sadhon": 1,
-          "Nahian": 1.5,
-          "Shahria": 1.5,
-          "Alamin": 1.5,
-          "Shopno": 1,
-          "Ovi": 1.5,
-          "Mujahid": 2
-        },
-        "6": {
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "7": {
-          "Shahria": 1,
-          "Alamin": 1,
-          "Shopno": 1,
-          "Ovi": 1,
-          "Mujahid": 1
-        },
-        "8": {
-          "Sadhon": 1,
-          "Nahian": 0,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 1
-        },
-        "9": {
-          "Shahria": 1,
-          "Alamin": 1,
-          "Shopno": 2,
-          "Ovi": 2,
-          "Mujahid": 2
-        },
-        "10": {
-          "Sadhon": 1,
-          "Shahria": 2,
-          "Alamin": 2,
-          "Shopno": 2,
-          "Ovi": 0.5,
-          "Mujahid": 2
-        }
-      },
-      "guests": {
-        "6": {
-          "Sadhon": 0,
-          "Nahian": 0,
-          "Shahria": 0,
-          "Alamin": 0,
-          "Shopno": 0,
-          "Ovi": 1,
-          "Mujahid": 0
-        }
-      },
-      "deposits": [
-        {
-          "id": "mx62nqejwynn",
-          "user": "Shopno",
-          "amount": 502.19,
-          "date": "2026-12-02",
-          "note": "জমা ৳500.00 + গত মাস পাবে ৳2.19 = নেট ৳502.19 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mx62nyn24nrz",
-          "user": "Ovi",
-          "amount": 608.4,
-          "date": "2026-12-02",
-          "note": "জমা ৳500.00 + গত মাস পাবে ৳108.40 = নেট ৳608.40 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mx7boeqc14pb",
-          "user": "Sadhon",
-          "amount": 824.1,
-          "date": "2026-12-03",
-          "note": "জমা ৳500.00 + গত মাস পাবে ৳324.10 = নেট ৳824.10 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mx7ii4dx5rh7",
-          "user": "Shopno",
-          "amount": 1000,
-          "date": "2026-12-03",
-          "note": ""
-        },
-        {
-          "id": "mx7iifwf1gsh",
-          "user": "Ovi",
-          "amount": 1000,
-          "date": "2026-12-03",
-          "note": ""
-        },
-        {
-          "id": "mx8qebv2b1aw",
-          "user": "Alamin",
-          "amount": -86.57,
-          "date": "2026-12-04",
-          "note": "জমা ৳250.00 - গত মাস দিতে হবে ৳336.57 = নেট ৳-86.57 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mxaea2u6w7gj",
-          "user": "Shahria",
-          "amount": 1666.02,
-          "date": "2026-12-05",
-          "note": "জমা ৳1500.00 + গত মাস পাবে ৳166.02 = নেট ৳1666.02 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mxal5vywjuuk",
-          "user": "Shopno",
-          "amount": 150,
-          "date": "2026-12-05",
-          "note": ""
-        },
-        {
-          "id": "mxal7t85bw6w",
-          "user": "Nahian",
-          "amount": 11.99,
-          "date": "2026-12-05",
-          "note": "জমা ৳0.00 + গত মাস পাবে ৳11.99 = নেট ৳11.99 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mxbx7p02auj4",
-          "user": "Mujahid",
-          "amount": -276.13,
-          "date": "2026-12-06",
-          "note": "জমা ৳0.00 - গত মাস দিতে হবে ৳276.13 = নেট ৳-276.13 (নভে 2026)",
-          "isAdjustment": true
-        },
-        {
-          "id": "mxc0krm0sdp1",
-          "user": "Mujahid",
-          "amount": 500,
-          "date": "2026-12-06",
-          "note": ""
-        },
-        {
-          "id": "mxdflin45qc0",
-          "user": "Alamin",
-          "amount": 200,
-          "date": "2026-12-07",
-          "note": ""
-        },
-        {
-          "id": "mxev2fell3de",
-          "user": "Nahian",
-          "amount": 1000,
-          "date": "2026-12-08",
-          "note": ""
-        },
-        {
-          "id": "mxevyywew791",
-          "user": "Mujahid",
-          "amount": 60,
-          "date": "2026-12-08",
-          "note": ""
-        },
-        {
-          "id": "mxgau0u2mkxi",
-          "user": "Alamin",
-          "amount": 1000,
-          "date": "2026-12-09",
-          "note": ""
-        }
-      ],
-      "expenditures": [
-        {
-          "id": "mx62ohea3stt",
-          "desc": "বাজার",
-          "amount": 760,
-          "date": "2026-12-02",
-          "buyer": "Ovi"
-        },
-        {
-          "id": "mx6es2ow4sj3",
-          "desc": "Bazar",
-          "amount": 240,
-          "date": "2026-12-02",
-          "buyer": "Shahria"
-        },
-        {
-          "id": "mx7mtt6w83r5",
-          "desc": "Bazar",
-          "amount": 140,
-          "date": "2026-12-03",
-          "buyer": "Nahian"
-        },
-        {
-          "id": "mx8dctjqu1ne",
-          "desc": "বাজার",
-          "amount": 450,
-          "date": "2026-12-04",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mx8qe2c2gnvi",
-          "desc": "বাজার",
-          "amount": 430,
-          "date": "2026-12-04",
-          "buyer": "Alamin"
-        },
-        {
-          "id": "mx9tjug83he5",
-          "desc": "বাজার",
-          "amount": 110,
-          "date": "2026-12-05",
-          "buyer": "Nahian"
-        },
-        {
-          "id": "mxakcr7uofhx",
-          "desc": "বাজার",
-          "amount": 180,
-          "date": "2026-12-05",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "mxasn2xe2e7r",
-          "desc": "মুরগি",
-          "amount": 260,
-          "date": "2026-12-06",
-          "buyer": "Shopno"
-        },
-        {
-          "id": "mxb8e19jejci",
-          "desc": "চাল",
-          "amount": 195,
-          "date": "2026-12-06",
-          "buyer": "Ovi"
-        },
-        {
-          "id": "mxbsf8guo50r",
-          "desc": "বেগুন",
-          "amount": 50,
-          "date": "2026-12-06",
-          "buyer": "Sadhon"
-        },
-        {
-          "id": "mxc0tc71jwwb",
-          "desc": "Hidden Bazar Adjustment",
-          "amount": 180,
-          "date": "2026-12-06",
-          "buyer": ""
-        },
-        {
-          "id": "mxdjk6xh4hjr",
-          "desc": "Bazar",
-          "amount": 600,
-          "date": "2026-12-07",
-          "buyer": "Mujahid"
-        },
-        {
-          "id": "mxevyprpa3tq",
-          "desc": "পিঁয়াজ",
-          "amount": 60,
-          "date": "2026-12-08",
-          "buyer": "Mujahid"
-        },
-        {
-          "id": "mxfv3sd14fnx",
-          "desc": "মুরগি, সবজি, তেল",
-          "amount": 565,
-          "date": "2026-12-09",
-          "buyer": "Ovi"
-        },
-        {
-          "id": "mxg9qfnbj5n2",
-          "desc": "ডিম",
-          "amount": 90,
-          "date": "2026-12-09",
-          "buyer": "Sadhon"
-        }
-      ],
-      "adjustedUsers": {
-        "Shopno": true,
-        "Ovi": true,
-        "Sadhon": true,
-        "Alamin": true,
-        "Shahria": true,
-        "Nahian": true,
-        "Mujahid": true
-      },
-      "finalCash": null,
-      "finMode": null
-    },
     "mt3_tg_messages": [
       {
         "id": "mxhy6qb69bt3",
@@ -2932,6 +2508,16 @@
           }
         ]
       }
+    ],
+    "mt3_tg_subscribers": [
+      "6667029843",
+      "6501020062",
+      "5567617813",
+      "7863401687",
+      "6029143590",
+      "8594778816",
+      "8815336624",
+      "7845211938"
     ],
     "mt3_2026_5": {
       "users": [
@@ -3397,6 +2983,420 @@
         "Nahian": true
       },
       "finalCash": 155
+    },
+    "mt3_2026_9": {
+      "users": [
+        "Sadhon",
+        "Nahian",
+        "Shahria",
+        "Alamin",
+        "Shopno",
+        "Ovi",
+        "Mujahid"
+      ],
+      "meals": {
+        "1": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "2": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "3": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 1
+        },
+        "4": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "5": {
+          "Sadhon": 2,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "6": {
+          "Sadhon": 1,
+          "Nahian": 1,
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shopno": 1,
+          "Ovi": 1,
+          "Mujahid": 1
+        },
+        "7": {
+          "Sadhon": 1,
+          "Nahian": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 1,
+          "Ovi": 1,
+          "Mujahid": 1
+        },
+        "8": {
+          "Sadhon": 2,
+          "Nahian": 0,
+          "Shahria": 1,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "9": {
+          "Sadhon": 1,
+          "Nahian": 0,
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shopno": 1,
+          "Ovi": 1,
+          "Mujahid": 1
+        },
+        "10": {
+          "Sadhon": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "11": {
+          "Sadhon": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "12": {
+          "Sadhon": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 1
+        },
+        "13": {
+          "Sadhon": 1,
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shopno": 1,
+          "Ovi": 1,
+          "Mujahid": 1
+        },
+        "14": {
+          "Alamin": 2,
+          "Shopno": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        },
+        "15": {
+          "Alamin": 1,
+          "Shopno": 1,
+          "Ovi": 0,
+          "Mujahid": 1
+        },
+        "28": {
+          "Shahria": 0.5,
+          "Alamin": 0.5,
+          "Shopno": 0.5,
+          "Ovi": 0.5,
+          "Mujahid": 0.5
+        },
+        "29": {
+          "Shahria": 1.5,
+          "Alamin": 1,
+          "Shopno": 0.5,
+          "Ovi": 0.5,
+          "Mujahid": 1.5
+        },
+        "30": {
+          "Shahria": 0,
+          "Alamin": 0,
+          "Shopno": 0,
+          "Ovi": 0,
+          "Mujahid": 0
+        }
+      },
+      "guests": {},
+      "deposits": [
+        {
+          "id": "mupeo77mteh3",
+          "user": "Nahian",
+          "amount": 38.91,
+          "date": "2026-10-01",
+          "note": "জমা ৳100.00 - গত মাস দিতে হবে ৳61.09 = নেট ৳38.91 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "muptpv4s1lr3",
+          "user": "Alamin",
+          "amount": -23.210000000000008,
+          "date": "2026-10-01",
+          "note": "জমা ৳150.00 - গত মাস দিতে হবে ৳173.21 = নেট ৳-23.21 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "muqk6fg9ae0g",
+          "user": "Alamin",
+          "amount": 150,
+          "date": "2026-10-02",
+          "note": ""
+        },
+        {
+          "id": "muqk7sghe58h",
+          "user": "Shopno",
+          "amount": 868.35,
+          "date": "2026-10-02",
+          "note": "জমা ৳1000.00 - গত মাস দিতে হবে ৳131.65 = নেট ৳868.35 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "muqk80fc0y65",
+          "user": "Ovi",
+          "amount": 1003.62,
+          "date": "2026-10-02",
+          "note": "জমা ৳1000.00 + গত মাস পাবে ৳3.62 = নেট ৳1003.62 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "muscklzjaw3u",
+          "user": "Shahria",
+          "amount": 1275.69,
+          "date": "2026-10-03",
+          "note": "জমা ৳1100.00 + গত মাস পাবে ৳175.69 = নেট ৳1275.69 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "muscln556406",
+          "user": "Shahria",
+          "amount": 300,
+          "date": "2026-10-03",
+          "note": ""
+        },
+        {
+          "id": "mutmzf928c0f",
+          "user": "Shopno",
+          "amount": 250,
+          "date": "2026-10-04",
+          "note": ""
+        },
+        {
+          "id": "muy42p28fedq",
+          "user": "Sadhon",
+          "amount": 1236.05,
+          "date": "2026-10-07",
+          "note": "জমা ৳1000.00 + গত মাস পাবে ৳236.05 = নেট ৳1236.05 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "muzmah8tkqzf",
+          "user": "Alamin",
+          "amount": 500,
+          "date": "2026-10-08",
+          "note": ""
+        },
+        {
+          "id": "mv51qi83b1os",
+          "user": "Mujahid",
+          "amount": 660.59,
+          "date": "2026-10-12",
+          "note": "জমা ৳700.00 - গত মাস দিতে হবে ৳39.41 = নেট ৳660.59 (সেপ্টেম্বর 2026)",
+          "isAdjustment": true
+        },
+        {
+          "id": "mvtabsv44rep",
+          "user": "Alamin",
+          "amount": 350,
+          "date": "2026-10-29",
+          "note": ""
+        }
+      ],
+      "expenditures": [
+        {
+          "id": "muptpc4xm1sh",
+          "desc": "বাজার",
+          "amount": 150,
+          "date": "2026-10-01",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "muqk6wmex91d",
+          "desc": "বাজার",
+          "amount": 140,
+          "date": "2026-10-02",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "muquhuyqlf3k",
+          "desc": "মুরগি, মশলা",
+          "amount": 380,
+          "date": "2026-10-02",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mur2fvihiyyw",
+          "desc": "Mach",
+          "amount": 200,
+          "date": "2026-10-02",
+          "buyer": "Nahian"
+        },
+        {
+          "id": "muskfxkxqkuu",
+          "desc": "Bazar",
+          "amount": 935,
+          "date": "2026-10-03",
+          "buyer": "Shopno"
+        },
+        {
+          "id": "mutmam8pnnh9",
+          "desc": "করলা, ডিম",
+          "amount": 155,
+          "date": "2026-10-04",
+          "buyer": "Shopno"
+        },
+        {
+          "id": "mutr77ahshux",
+          "desc": "bazar",
+          "amount": 50,
+          "date": "2026-10-04",
+          "buyer": "Ovi"
+        },
+        {
+          "id": "mutx3kmu1dvh",
+          "desc": "মাছ, বেগুন, পিয়াজ, পলিথিন",
+          "amount": 500,
+          "date": "2026-10-04",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "muv2rpuxemq9",
+          "desc": "বাজার",
+          "amount": 40,
+          "date": "2026-10-05",
+          "buyer": "Nahian"
+        },
+        {
+          "id": "muwl6wniaf26",
+          "desc": "বাজার",
+          "amount": 334,
+          "date": "2026-10-06",
+          "buyer": "Ovi"
+        },
+        {
+          "id": "muxma91227ez",
+          "desc": "পুঁইশাক",
+          "amount": 80,
+          "date": "2026-10-07",
+          "buyer": "Shopno"
+        },
+        {
+          "id": "muyerr70ago0",
+          "desc": "bazar",
+          "amount": 260,
+          "date": "2026-10-07",
+          "buyer": "Shahria"
+        },
+        {
+          "id": "muzf4asnbg2q",
+          "desc": "বাজার",
+          "amount": 600,
+          "date": "2026-10-08",
+          "buyer": "Shahria"
+        },
+        {
+          "id": "muzod8rkr1sf",
+          "desc": "বাজার",
+          "amount": 445,
+          "date": "2026-10-08",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mv0xf0n3opt8",
+          "desc": "bazar",
+          "amount": 60,
+          "date": "2026-10-09",
+          "buyer": "Alamin"
+        },
+        {
+          "id": "mv2hfn62uoz4",
+          "desc": "মুরগি",
+          "amount": 300,
+          "date": "2026-10-10",
+          "buyer": "Shopno"
+        },
+        {
+          "id": "mv3v6c6djt3n",
+          "desc": "বাজার",
+          "amount": 500,
+          "date": "2026-10-11",
+          "buyer": "Shopno"
+        },
+        {
+          "id": "mv52i2utmp5y",
+          "desc": "বাজার",
+          "amount": 300,
+          "date": "2026-10-12",
+          "buyer": "Sadhon"
+        },
+        {
+          "id": "mv70havune4h",
+          "desc": "বাজার",
+          "amount": 290,
+          "date": "2026-10-14",
+          "buyer": ""
+        },
+        {
+          "id": "mvtcfuh40ve8",
+          "desc": "bazar",
+          "amount": 370,
+          "date": "2026-10-29",
+          "buyer": "Shahria"
+        },
+        {
+          "id": "mvtv0kc1sy5r",
+          "desc": "bazar",
+          "amount": 30,
+          "date": "2026-10-29",
+          "buyer": "Shahria"
+        }
+      ],
+      "adjustedUsers": {
+        "Nahian": true,
+        "Alamin": true,
+        "Shopno": true,
+        "Ovi": true,
+        "Shahria": true,
+        "Sadhon": true,
+        "Mujahid": true
+      },
+      "finalCash": 80,
+      "finMode": "mismatch",
+      "finalMode": "mismatch"
     },
     "mt3_2026_8": {
       "users": [
