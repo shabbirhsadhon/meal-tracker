@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-16T16:54:27.725Z",
+  "createdAt": "2026-12-16T16:54:35.169Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2768,6 +2768,45 @@
       "finMode": null
     },
     "mt3_tg_messages": [
+      {
+        "id": "mxqdet38asvs",
+        "text": "📝 <b>মিলট্র্যাকার আপডেট</b> — ডিসেম্বর 2026\n<blockquote>💰 নতুন ডিপোজিট: Nahian — ৳500.00</blockquote>\n<blockquote>🏦 টোটাল ডিপোজিট (Nahian) — ৳1511.99</blockquote>\n<blockquote>📊 <b>চলতি অবস্থা:</b>\nমিল ব্যালেন্স: ৳2934.00\nমোট খরচ: ৳6976.00\nমোট ডিপোজিট: ৳9910.00\nমোট মিল: 141.5\nমিল রেট: ৳49.30</blockquote>",
+        "sentAt": "2026-12-16T16:54:33.668Z",
+        "msgIds": [
+          {
+            "chatId": "6029143590",
+            "msgId": 5294
+          },
+          {
+            "chatId": "8815336624",
+            "msgId": 5293
+          },
+          {
+            "chatId": "6667029843",
+            "msgId": 5295
+          },
+          {
+            "chatId": "8594778816",
+            "msgId": 5296
+          },
+          {
+            "chatId": "7845211938",
+            "msgId": 5297
+          },
+          {
+            "chatId": "6501020062",
+            "msgId": 5298
+          },
+          {
+            "chatId": "7863401687",
+            "msgId": 5299
+          },
+          {
+            "chatId": "5567617813",
+            "msgId": 5300
+          }
+        ]
+      },
       {
         "id": "mxq3b6u05ecw",
         "text": "📝 <b>মিলট্র্যাকার আপডেট</b> — ডিসেম্বর 2026\n<blockquote>💰 নতুন ডিপোজিট: Alamin — ৳250.00</blockquote>\n<blockquote>🏦 টোটাল ডিপোজিট (Alamin) — ৳1363.43</blockquote>\n<blockquote>📊 <b>চলতি অবস্থা:</b>\nমিল ব্যালেন্স: ৳2434.00\nমোট খরচ: ৳6976.00\nমোট ডিপোজিট: ৳9410.00\nমোট মিল: 136.5\nমিল রেট: ৳51.11</blockquote>",
