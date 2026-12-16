@@ -2769,6 +2769,45 @@
     },
     "mt3_tg_messages": [
       {
+        "id": "33cx6gle",
+        "text": "🌙 <b>দৈনিক সারসংক্ষেপ — 16 ডিসেম্বর 2026 (বুধ)</b>\n<blockquote>🍽 <b>গতকালের মিল</b> (মোট: 5)\n  👤 Nahian: 1\n  👤 Shahria: 1\n  👤 Alamin: 1\n  👤 Shopno: 1\n  👤 Mujahid: 1</blockquote>\n<blockquote>💰 <b>গতকালের ডিপোজিট</b>\n  💰 Alamin: ৳250.00\n  💰 Nahian: ৳500.00</blockquote>\n<blockquote>🛒 <b>গতকালের খরচ</b>\n  🛒 bazar: ৳60.00\n  🛒 bazar: ৳90.00</blockquote>\n<blockquote>📊 <b>ডিসেম্বর মাসের সার্বিক অবস্থা:</b>\nমিল ব্যালেন্স: ৳2934.00\nমোট খরচ: ৳6976.00\nমোট ডিপোজিট: ৳9910.00\nমোট মিল: 141.5\nমিল রেট: ৳49.30</blockquote>\n<blockquote>⚖️ <b>দেনা পাওনা:</b>\n✅ Sadhon: ৳528.30 পাবে\n✅ Nahian: ৳673.88 পাবে\n✅ Shahria: ৳458.16 পাবে\n✅ Alamin: ৳106.27 পাবে\n✅ Shopno: ৳419.68 পাবে\n✅ Ovi: ৳597.74 পাবে\n✅ Mujahid: ৳149.96 পাবে</blockquote>",
+        "sentAt": "2026-12-17T00:01:23.184455+06:00",
+        "msgIds": [
+          {
+            "chatId": "6667029843",
+            "msgId": 5301
+          },
+          {
+            "chatId": "6501020062",
+            "msgId": 5302
+          },
+          {
+            "chatId": "5567617813",
+            "msgId": 5303
+          },
+          {
+            "chatId": "7863401687",
+            "msgId": 5304
+          },
+          {
+            "chatId": "6029143590",
+            "msgId": 5305
+          },
+          {
+            "chatId": "8594778816",
+            "msgId": 5306
+          },
+          {
+            "chatId": "8815336624",
+            "msgId": 5307
+          },
+          {
+            "chatId": "7845211938",
+            "msgId": 5308
+          }
+        ]
+      },
+      {
         "id": "mxqdet38asvs",
         "text": "📝 <b>মিলট্র্যাকার আপডেট</b> — ডিসেম্বর 2026\n<blockquote>💰 নতুন ডিপোজিট: Nahian — ৳500.00</blockquote>\n<blockquote>🏦 টোটাল ডিপোজিট (Nahian) — ৳1511.99</blockquote>\n<blockquote>📊 <b>চলতি অবস্থা:</b>\nমিল ব্যালেন্স: ৳2934.00\nমোট খরচ: ৳6976.00\nমোট ডিপোজিট: ৳9910.00\nমোট মিল: 141.5\nমিল রেট: ৳49.30</blockquote>",
         "sentAt": "2026-12-16T16:54:33.668Z",
