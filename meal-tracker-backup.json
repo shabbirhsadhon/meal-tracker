@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-19T18:57:38.386Z",
+  "createdAt": "2026-12-20T10:37:03.213Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2817,6 +2817,13 @@
           "amount": 250,
           "date": "2026-12-20",
           "buyer": "Shopno"
+        },
+        {
+          "id": "mxvpope0axsp",
+          "desc": "Chal, Piyaj",
+          "amount": 265,
+          "date": "2026-12-20",
+          "buyer": "Sadhon"
         }
       ],
       "adjustedUsers": {
