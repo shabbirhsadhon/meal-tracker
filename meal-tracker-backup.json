@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-22T17:33:40.668Z",
+  "createdAt": "2026-12-22T18:02:23.763Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -3185,45 +3185,6 @@
           {
             "chatId": "8815336624",
             "msgId": 5412
-          }
-        ]
-      },
-      {
-        "id": "nsx5h4l8",
-        "text": "🌙 <b>দৈনিক সারসংক্ষেপ — 20 ডিসেম্বর 2026 (রবি)</b>\n<blockquote>🍽 <b>গতকালের মিল</b> (মোট: 12)\n  👤 Sadhon: 2\n  👤 Nahian: 1\n  👤 Shahria: 2\n  👤 Alamin: 2\n  👤 Shopno: 1.5\n  👤 Ovi: 1.5\n  👤 Mujahid: 2</blockquote>\n<blockquote>💰 <b>গতকালের ডিপোজিট</b>\n  কোনো ডিপোজিট নেই</blockquote>\n<blockquote>🛒 <b>গতকালের খরচ</b>\n  🛒 Murgi: ৳250.00\n  🛒 Chal, Piyaj: ৳265.00\n  🛒 বাজার: ৳160.00\n  🛒 মাছ: ৳230.00</blockquote>\n<blockquote>📊 <b>ডিসেম্বর মাসের সার্বিক অবস্থা:</b>\nমিল ব্যালেন্স: ৳1279.00\nমোট খরচ: ৳9131.00\nমোট ডিপোজিট: ৳10410.00\nমোট মিল: 184\nমিল রেট: ৳49.62</blockquote>\n<blockquote>⚖️ <b>দেনা পাওনা:</b>\n✅ Sadhon: ৳827.85 পাবে\n✅ Nahian: ৳320.99 পাবে\n✅ Shahria: ৳102.83 পাবে\n❌ Alamin: ৳299.01 দিতে হবে\n✅ Shopno: ৳64.19 পাবে\n✅ Ovi: ৳417.40 পাবে\n❌ Mujahid: ৳155.26 দিতে হবে</blockquote>",
-        "sentAt": "2026-12-21T00:01:24.593885+06:00",
-        "msgIds": [
-          {
-            "chatId": "6667029843",
-            "msgId": 5397
-          },
-          {
-            "chatId": "6501020062",
-            "msgId": 5398
-          },
-          {
-            "chatId": "5567617813",
-            "msgId": 5399
-          },
-          {
-            "chatId": "7863401687",
-            "msgId": 5400
-          },
-          {
-            "chatId": "6029143590",
-            "msgId": 5401
-          },
-          {
-            "chatId": "8594778816",
-            "msgId": 5402
-          },
-          {
-            "chatId": "8815336624",
-            "msgId": 5403
-          },
-          {
-            "chatId": "7845211938",
-            "msgId": 5404
           }
         ]
       }
