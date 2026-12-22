@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-22T15:51:57.113Z",
+  "createdAt": "2026-12-22T15:52:04.658Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2899,6 +2899,45 @@
       "finMode": null
     },
     "mt3_tg_messages": [
+      {
+        "id": "mxyvtj6cddtd",
+        "text": "📝 <b>মিলট্র্যাকার আপডেট</b> — ডিসেম্বর 2026\n<blockquote>🛒 নতুন খরচ: Chaal — ৳150.00 (Ovi)</blockquote>\n<blockquote>📊 <b>চলতি অবস্থা:</b>\nমিল ব্যালেন্স: ৳474.00\nমোট খরচ: ৳9936.00\nমোট ডিপোজিট: ৳10410.00\nমোট মিল: 195.5\nমিল রেট: ৳50.82</blockquote>",
+        "sentAt": "2026-12-22T15:52:03.156Z",
+        "msgIds": [
+          {
+            "chatId": "8815336624",
+            "msgId": 5437
+          },
+          {
+            "chatId": "7845211938",
+            "msgId": 5438
+          },
+          {
+            "chatId": "7863401687",
+            "msgId": 5439
+          },
+          {
+            "chatId": "6501020062",
+            "msgId": 5440
+          },
+          {
+            "chatId": "5567617813",
+            "msgId": 5441
+          },
+          {
+            "chatId": "8594778816",
+            "msgId": 5442
+          },
+          {
+            "chatId": "6667029843",
+            "msgId": 5443
+          },
+          {
+            "chatId": "6029143590",
+            "msgId": 5444
+          }
+        ]
+      },
       {
         "id": "mahh7pnt",
         "text": "🌙 <b>দৈনিক সারসংক্ষেপ — 21 ডিসেম্বর 2026 (সোম)</b>\n<blockquote>🍽 <b>গতকালের মিল</b> (মোট: 11.5)\n  👤 Sadhon: 2\n  👤 Nahian: 1.5\n  👤 Shahria: 2\n  👤 Alamin: 2\n  👤 Shopno: 1.5\n  👤 Ovi: 1.5\n  👤 Mujahid: 1</blockquote>\n<blockquote>💰 <b>গতকালের ডিপোজিট</b>\n  কোনো ডিপোজিট নেই</blockquote>\n<blockquote>🛒 <b>গতকালের খরচ</b>\n  🛒 বাজার: ৳130.00\n  🛒 বাজার: ৳145.00</blockquote>\n<blockquote>📊 <b>ডিসেম্বর মাসের সার্বিক অবস্থা:</b>\nমিল ব্যালেন্স: ৳1004.00\nমোট খরচ: ৳9406.00\nমোট ডিপোজিট: ৳10410.00\nমোট মিল: 195.5\nমিল রেট: ৳48.11</blockquote>\n<blockquote>⚖️ <b>দেনা পাওনা:</b>\n✅ Sadhon: ৳746.75 পাবে\n✅ Nahian: ৳285.12 পাবে\n✅ Shahria: ৳54.25 পাবে\n❌ Alamin: ৳344.56 দিতে হবে\n✅ Shopno: ৳40.42 পাবে\n✅ Ovi: ৳381.53 পাবে\n❌ Mujahid: ৳159.51 দিতে হবে</blockquote>",
