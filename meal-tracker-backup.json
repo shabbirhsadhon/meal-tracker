@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-22T15:52:04.658Z",
+  "createdAt": "2026-12-22T17:25:14.202Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2463,6 +2463,15 @@
           "Shopno": 1.5,
           "Ovi": 1.5,
           "Mujahid": 1
+        },
+        "22": {
+          "Mujahid": 2,
+          "Ovi": 2,
+          "Shopno": 1.5,
+          "Alamin": 2,
+          "Shahria": 2,
+          "Nahian": 2,
+          "Sadhon": 2
         }
       },
       "guests": {
