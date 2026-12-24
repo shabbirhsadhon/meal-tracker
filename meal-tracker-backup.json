@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-24T15:55:37.668Z",
+  "createdAt": "2026-12-24T15:58:25.641Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2946,6 +2946,13 @@
           "amount": 100,
           "date": "2026-12-24",
           "buyer": "Shahria"
+        },
+        {
+          "id": "my1qxeh7r1u2",
+          "desc": "Unknown Entry Adjustment",
+          "amount": 154,
+          "date": "2026-12-24",
+          "buyer": ""
         }
       ],
       "adjustedUsers": {
