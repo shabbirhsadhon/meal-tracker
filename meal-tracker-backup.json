@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-26T16:31:38.989Z",
+  "createdAt": "2026-12-26T16:48:46.383Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -3019,6 +3019,13 @@
           "amount": 60,
           "date": "2026-12-26",
           "buyer": "Nahian"
+        },
+        {
+          "id": "my4nlumgxd0j",
+          "desc": "বাজার",
+          "amount": 375,
+          "date": "2026-12-26",
+          "buyer": "Shopno"
         }
       ],
       "adjustedUsers": {
