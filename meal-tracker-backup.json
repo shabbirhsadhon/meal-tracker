@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-29T13:04:40.022Z",
+  "createdAt": "2026-12-29T13:58:19.552Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2723,6 +2723,13 @@
           "id": "my8kdte1yi29",
           "user": "Mujahid",
           "amount": 300,
+          "date": "2026-12-29",
+          "note": ""
+        },
+        {
+          "id": "my8ru7k2ij57",
+          "user": "Ovi",
+          "amount": 150,
           "date": "2026-12-29",
           "note": ""
         }
