@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2026-12-31T18:45:06.785Z",
+  "createdAt": "2026-12-31T18:45:19.275Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2038,6 +2038,35 @@
       "finalCash": 80,
       "finMode": "mismatch",
       "finalMode": "mismatch"
+    },
+    "mt3_2027_0": {
+      "users": [
+        "Sadhon",
+        "Nahian",
+        "Shahria",
+        "Alamin",
+        "Shopno",
+        "Ovi",
+        "Mujahid"
+      ],
+      "meals": {},
+      "guests": {},
+      "deposits": [
+        {
+          "id": "mybwyzpp6s41",
+          "user": "Sadhon",
+          "amount": 523.65,
+          "date": "2027-01-01",
+          "note": "জমা ৳500.00 + গত মাস পাবে ৳23.65 = নেট ৳523.65 (ডিসে 2026)",
+          "isAdjustment": true
+        }
+      ],
+      "expenditures": [],
+      "adjustedUsers": {
+        "Sadhon": true
+      },
+      "finalCash": null,
+      "finMode": null
     },
     "mt3_2026_4": {
       "users": [
