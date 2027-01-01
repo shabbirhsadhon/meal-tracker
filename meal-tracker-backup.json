@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2027-01-01T10:18:58.198Z",
+  "createdAt": "2027-01-01T10:19:09.965Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2059,6 +2059,13 @@
           "date": "2027-01-01",
           "note": "জমা ৳500.00 + গত মাস পাবে ৳23.65 = নেট ৳523.65 (ডিসে 2026)",
           "isAdjustment": true
+        },
+        {
+          "id": "mycubx9scqug",
+          "user": "Sadhon",
+          "amount": 110,
+          "date": "2027-01-01",
+          "note": ""
         }
       ],
       "expenditures": [
