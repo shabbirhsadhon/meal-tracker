@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2027-01-01T10:20:26.388Z",
+  "createdAt": "2027-01-01T10:20:30.869Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2058,7 +2058,17 @@
           "Mujahid": 2
         }
       },
-      "guests": {},
+      "guests": {
+        "1": {
+          "Sadhon": 0,
+          "Nahian": 0,
+          "Shahria": 1,
+          "Alamin": 1,
+          "Shopno": 0,
+          "Ovi": 0,
+          "Mujahid": 0
+        }
+      },
       "deposits": [
         {
           "id": "mybwyzpp6s41",
