@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2027-01-01T10:19:16.632Z",
+  "createdAt": "2027-01-01T10:20:26.388Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2049,7 +2049,15 @@
         "Ovi",
         "Mujahid"
       ],
-      "meals": {},
+      "meals": {
+        "1": {
+          "Sadhon": 2,
+          "Shahria": 2,
+          "Alamin": 2,
+          "Ovi": 2,
+          "Mujahid": 2
+        }
+      },
       "guests": {},
       "deposits": [
         {
