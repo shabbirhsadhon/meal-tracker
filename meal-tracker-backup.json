@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "createdAt": "2027-01-02T08:38:26.684Z",
+  "createdAt": "2027-01-02T08:38:35.899Z",
   "appName": "মিলট্র্যাকার",
   "users": [
     "Sadhon",
@@ -2129,6 +2129,13 @@
           "amount": 20,
           "date": "2027-01-01",
           "buyer": "Shahria"
+        },
+        {
+          "id": "mye66g0v0aa4",
+          "desc": "vim",
+          "amount": 20,
+          "date": "2027-01-02",
+          "buyer": "Sadhon"
         }
       ],
       "adjustedUsers": {
